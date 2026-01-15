@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_06_06.dir/lessons/06-stack-heap/06-malloc/main.c.o" "CMakeFiles/lesson_06_06.dir/lessons/06-stack-heap/06-malloc/exercise.c.o" -o lesson_06_06  libmunit.a 

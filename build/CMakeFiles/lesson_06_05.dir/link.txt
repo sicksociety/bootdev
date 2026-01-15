@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_06_05.dir/lessons/06-stack-heap/05-the-heap/main.c.o" "CMakeFiles/lesson_06_05.dir/lessons/06-stack-heap/05-the-heap/exercise.c.o" -o lesson_06_05  libmunit.a 

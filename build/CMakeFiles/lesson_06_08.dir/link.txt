@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_06_08.dir/lessons/06-stack-heap/08-endianness/main.c.o" "CMakeFiles/lesson_06_08.dir/lessons/06-stack-heap/08-endianness/exercise.c.o" -o lesson_06_08  libmunit.a 

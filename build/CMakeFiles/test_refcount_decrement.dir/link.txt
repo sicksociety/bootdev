@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_refcount_decrement.dir/tests/test_refcount_decrement.c.o "CMakeFiles/test_refcount_decrement.dir/lessons/10-refcounting/04-decrement-and-free/snekobject.c.o" -o test_refcount_decrement  libmunit.a libbootlib.a 

@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_10_05.dir/lessons/10-refcounting/05-vectors/main.c.o" "CMakeFiles/lesson_10_05.dir/lessons/10-refcounting/05-vectors/snekobject.c.o" -o lesson_10_05  libmunit.a libbootlib.a 

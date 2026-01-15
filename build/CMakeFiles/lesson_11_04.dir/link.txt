@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_11_04.dir/lessons/11-mark-sweep/04-tracking-objects/main.c.o" "CMakeFiles/lesson_11_04.dir/lessons/11-mark-sweep/04-tracking-objects/vm.c.o" "CMakeFiles/lesson_11_04.dir/lessons/11-mark-sweep/04-tracking-objects/stack.c.o" "CMakeFiles/lesson_11_04.dir/lessons/11-mark-sweep/04-tracking-objects/sneknew.c.o" -o lesson_11_04  libmunit.a libbootlib.a 

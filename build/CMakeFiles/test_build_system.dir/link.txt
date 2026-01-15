@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_build_system.dir/tests/test_build_system.c.o -o test_build_system  libmunit.a libbootlib.a 

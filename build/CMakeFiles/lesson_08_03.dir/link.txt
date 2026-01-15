@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_08_03.dir/lessons/08-data-structures/03-stack-pop/main.c.o" "CMakeFiles/lesson_08_03.dir/lessons/08-data-structures/03-stack-pop/snekstack.c.o" -o lesson_08_03  libmunit.a libbootlib.a 

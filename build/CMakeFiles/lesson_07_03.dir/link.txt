@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_07_03.dir/lessons/07-pointers/03-void-pointers/main.c.o" "CMakeFiles/lesson_07_03.dir/lessons/07-pointers/03-void-pointers/exercise.c.o" -o lesson_07_03  libmunit.a 

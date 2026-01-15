@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_09_06.dir/lessons/09-snek-objects/06-arrays/main.c.o" "CMakeFiles/lesson_09_06.dir/lessons/09-snek-objects/06-arrays/snekobject.c.o" -o lesson_09_06  libmunit.a libbootlib.a 

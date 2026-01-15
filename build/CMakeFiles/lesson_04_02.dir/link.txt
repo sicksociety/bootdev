@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_04_02.dir/lessons/04-enums/02-non-default-values/main.c.o" -o lesson_04_02  libmunit.a 

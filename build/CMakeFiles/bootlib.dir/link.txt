@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbootlib.a CMakeFiles/bootlib.dir/src/bootlib.c.o
+/usr/bin/ranlib libbootlib.a

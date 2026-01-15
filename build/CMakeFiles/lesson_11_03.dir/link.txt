@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_11_03.dir/lessons/11-mark-sweep/03-stack-frames/main.c.o" "CMakeFiles/lesson_11_03.dir/lessons/11-mark-sweep/03-stack-frames/vm.c.o" "CMakeFiles/lesson_11_03.dir/lessons/11-mark-sweep/03-stack-frames/stack.c.o" -o lesson_11_03  libmunit.a libbootlib.a 

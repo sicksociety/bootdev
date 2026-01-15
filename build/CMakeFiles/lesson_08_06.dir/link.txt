@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_08_06.dir/lessons/08-data-structures/06-multiple-types/main.c.o" "CMakeFiles/lesson_08_06.dir/lessons/08-data-structures/06-multiple-types/snekstack.c.o" "CMakeFiles/lesson_08_06.dir/lessons/08-data-structures/06-multiple-types/exercise.c.o" -o lesson_08_06  libmunit.a 

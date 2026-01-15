@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_09_02.dir/lessons/09-snek-objects/02-integer/main.c.o" "CMakeFiles/lesson_09_02.dir/lessons/09-snek-objects/02-integer/snekobject.c.o" -o lesson_09_02  libmunit.a 

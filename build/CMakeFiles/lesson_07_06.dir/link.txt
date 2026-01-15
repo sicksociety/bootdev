@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_07_06.dir/lessons/07-pointers/06-generic-swap/main.c.o" "CMakeFiles/lesson_07_06.dir/lessons/07-pointers/06-generic-swap/exercise.c.o" -o lesson_07_06  libmunit.a libbootlib.a 

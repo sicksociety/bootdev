@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_refcount_increment.dir/tests/test_refcount_increment.c.o "CMakeFiles/test_refcount_increment.dir/lessons/10-refcounting/03-increment/snekobject.c.o" -o test_refcount_increment  libmunit.a libbootlib.a 

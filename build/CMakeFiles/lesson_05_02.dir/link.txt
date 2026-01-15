@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_05_02.dir/lessons/05-unions/02-memory-layout/main.c.o" "CMakeFiles/lesson_05_02.dir/lessons/05-unions/02-memory-layout/layout.c.o" -o lesson_05_02  libmunit.a 

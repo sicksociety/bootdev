@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_07_04.dir/lessons/07-pointers/04-swapping-integers/main.c.o" "CMakeFiles/lesson_07_04.dir/lessons/07-pointers/04-swapping-integers/exercise.c.o" -o lesson_07_04  libmunit.a 

@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_04_03.dir/lessons/04-enums/03-switch-case/main.c.o" "CMakeFiles/lesson_04_03.dir/lessons/04-enums/03-switch-case/http.c.o" -o lesson_04_03  libmunit.a 

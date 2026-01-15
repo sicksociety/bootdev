@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_10_04.dir/lessons/10-refcounting/04-decrement-and-free/main.c.o" "CMakeFiles/lesson_10_04.dir/lessons/10-refcounting/04-decrement-and-free/snekobject.c.o" -o lesson_10_04  libmunit.a libbootlib.a 

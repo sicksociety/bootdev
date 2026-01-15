@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_05_03.dir/lessons/05-unions/03-union-size/main.c.o" "CMakeFiles/lesson_05_03.dir/lessons/05-unions/03-union-size/sizes.c.o" -o lesson_05_03  libmunit.a 

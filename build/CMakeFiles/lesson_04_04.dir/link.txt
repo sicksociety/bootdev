@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_04_04.dir/lessons/04-enums/04-sizeof-enum/main.c.o" "CMakeFiles/lesson_04_04.dir/lessons/04-enums/04-sizeof-enum/sizes.c.o" -o lesson_04_04  libmunit.a 

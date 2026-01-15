@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_05_04.dir/lessons/05-unions/04-helper-fields/main.c.o" -o lesson_05_04  libmunit.a 

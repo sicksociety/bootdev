@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/lesson_08_05.dir/lessons/08-data-structures/05-dangerous-push/main.c.o" "CMakeFiles/lesson_08_05.dir/lessons/08-data-structures/05-dangerous-push/snekstack.c.o" "CMakeFiles/lesson_08_05.dir/lessons/08-data-structures/05-dangerous-push/exercise.c.o" -o lesson_08_05  libmunit.a 
